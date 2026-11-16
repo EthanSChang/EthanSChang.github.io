@@ -31,15 +31,15 @@ title: 'Bike Linkage Simulation'
 The calculated results agree quite closely with published figures, which I'm quite happy about. They aren't perfect, but I suspect this is mostly due to the input data on the suspension geometry. I simply took an image of the bikes into Onshape and pulled pivot points off the image, but this likely isn't quite accurate. A few results are shown below.
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/linkage_simulation/cover_img.webp">
-<img class="markdown_image" src="/major_projects/linkage_simulation/raaw_madonna_pinkbike.webp">
+<img class="markdown_image" src="/projects/linkage_simulation/cover_img.webp">
+<img class="markdown_image" src="/projects/linkage_simulation/raaw_madonna_pinkbike.webp">
 </div>
 
 <h3 style="text-align: center;">Raaw madonna v3 (horst link) - My results (left) and Pinkbike published results (right)</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/linkage_simulation/starling_megamurmur.webp">
-<img class="markdown_image" src="/major_projects/linkage_simulation/starling_megamurmur_pinkbike.webp">
+<img class="markdown_image" src="/projects/linkage_simulation/starling_megamurmur.webp">
+<img class="markdown_image" src="/projects/linkage_simulation/starling_megamurmur_pinkbike.webp">
 </div>
 
 <h3 style="text-align: center;">Starling MegaMurmur (single pivot) - My results (left) and Pinkbike published results (right)</h3>

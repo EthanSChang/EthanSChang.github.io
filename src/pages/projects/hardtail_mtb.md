@@ -7,7 +7,7 @@ I joined Cal Poly Bike Builders as a freshman with a interest in building bikes,
 
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/geo_sketch.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/geo_sketch.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -15,7 +15,7 @@ I based the geometry on the Neuhaus solstice, shooting for a trail bike that lea
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/cad.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/cad.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -23,8 +23,8 @@ I did all the cad for the bike in Onshape, including modeling custom dropouts ba
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/weld_practice1.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/weld_practice2.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/weld_practice1.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/weld_practice2.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -32,7 +32,7 @@ Learning to weld, slowly but surely.
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/seat_tube.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/seat_tube.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -40,8 +40,8 @@ The first weld on the frame - the fusion weld for the seat tube collar!
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/frame_fixture.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/front_triangle.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/frame_fixture.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/front_triangle.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -49,8 +49,8 @@ The front triangle in the fixture and welded.
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/dropout3.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/dropout4.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/dropout3.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/dropout4.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -58,8 +58,8 @@ Custom machined stainless dropouts.
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/yoke1.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/yoke2.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/yoke1.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/yoke2.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -67,8 +67,8 @@ The plate yoke. The fixture I designed melted while tacking and got stuck to the
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/frame1.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/frame2.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/frame1.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/frame2.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -76,8 +76,8 @@ The finished frame before powdercoat. It ended up weighing 5.9lbs before paint, 
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/powdercoat.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/reaming.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/powdercoat.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/reaming.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -85,8 +85,8 @@ The frame after powdercoating. Quite a bit darker than the advertised color onli
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/full_bike.webp">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/bike_rear.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/full_bike.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/bike_rear.webp">
 </div>
 
 <h4 style="text-align: center;">
@@ -94,7 +94,7 @@ The finished bike!
 </h4>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/hardtail_mtb/full_bike2.webp">
+<img class="markdown_image" src="/projects/hardtail_mtb/full_bike2.webp">
 </div>
 
 Specs:

@@ -8,63 +8,63 @@ In Fall 2023, I joined Polysat, Cal Poly's cubesat program. I'm currently workin
 I'm currently the structures and mechanisms lead for the project. I've been helping with DFM analysis, tolerancing and anodizing considerations, fixture design, CAM development, and the actual CNC machining. To date, I've machined the entire structure of the satellite. Over the 2024 winter break, all the parts were type 3 hard anodized. I put all my machined components together and I'm glad that we officialy meet CubeSat spec! 
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/cover_img.webp">
-<img class="markdown_image" src="/major_projects/polysat/cnc_mill.webp">
+<img class="markdown_image" src="/projects/polysat/cover_img.webp">
+<img class="markdown_image" src="/projects/polysat/cnc_mill.webp">
 </div>
 
 <h3 style="text-align: center;">Left: SAL-E CAD model Right: CNC machining the first SAL-E part</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/shoe_op1.webp">
-<img class="markdown_image" src="/major_projects/polysat/shoe_fixture.webp">
-<img class="markdown_image" src="/major_projects/polysat/shoe_op2.webp">
+<img class="markdown_image" src="/projects/polysat/shoe_op1.webp">
+<img class="markdown_image" src="/projects/polysat/shoe_fixture.webp">
+<img class="markdown_image" src="/projects/polysat/shoe_op2.webp">
 </div>
 
 <h3 style="text-align: center;">OP1, Fixture plate, and OP2 of the shoe</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/top_op1.webp">
-<img class="markdown_image" src="/major_projects/polysat/tophat_fixture.webp">
+<img class="markdown_image" src="/projects/polysat/top_op1.webp">
+<img class="markdown_image" src="/projects/polysat/tophat_fixture.webp">
 </div>
 
 <h3 style="text-align: center;">Top hat OP1 and machined fixture</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/top_hat_op3.webp">
-<img class="markdown_image" src="/major_projects/polysat/top_hat_finished.webp">
+<img class="markdown_image" src="/projects/polysat/top_hat_op3.webp">
+<img class="markdown_image" src="/projects/polysat/top_hat_finished.webp">
 </div>
 
 <h3 style="text-align: center;">OP3 and finished part</h3>
 
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/rail.webp">
+<img class="markdown_image" src="/projects/polysat/rail.webp">
 </div>
 
 <h3 style="text-align: center;">Machined side rail</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/counterweight1.webp">
-<img class="markdown_image" src="/major_projects/polysat/counterweight2.webp">
+<img class="markdown_image" src="/projects/polysat/counterweight1.webp">
+<img class="markdown_image" src="/projects/polysat/counterweight2.webp">
 </div>
 
 <h3 style="text-align: center;">Machining an engraved counterweight</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/battery_bracket1.webp">
-<img class="markdown_image" src="/major_projects/polysat/battery_bracket2.webp">
+<img class="markdown_image" src="/projects/polysat/battery_bracket1.webp">
+<img class="markdown_image" src="/projects/polysat/battery_bracket2.webp">
 </div>
 
 <h3 style="text-align: center;">Machining battery bracket components</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/anodized.webp">
-<img class="markdown_image" src="/major_projects/polysat/anodized_closeup.webp">
+<img class="markdown_image" src="/projects/polysat/anodized.webp">
+<img class="markdown_image" src="/projects/polysat/anodized_closeup.webp">
 </div>
 
 <h3 style="text-align: center;">Components back from anodizing. I'm really happy with how the parts look!</h3>
 
 <div class="markdown_img_container">
-<img class="markdown_image" src="/major_projects/polysat/assembled.webp">
+<img class="markdown_image" src="/projects/polysat/assembled.webp">
 </div>
 <h3 style="text-align: center;">The assembled structure. Crazy to think that this will be in space in November 2025!</h3>
